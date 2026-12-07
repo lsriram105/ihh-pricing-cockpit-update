@@ -1,0 +1,21 @@
+﻿ProcedureID,ProcedureName,Specialty,BaseBenchmarkRM,Active
+P001,Knee replacement,Orthopaedics,19000,True
+P002,Hip replacement,Orthopaedics,22000,True
+P003,ACL reconstruction,Orthopaedics,13500,True
+P004,Coronary stent,Cardiology,28500,True
+P005,Coronary angiography,Cardiology,7200,True
+P006,Pacemaker insertion,Cardiology,31000,True
+P007,MRI scan,Diagnostics,1600,True
+P008,CT scan,Diagnostics,1200,True
+P009,PET-CT scan,Diagnostics,4200,True
+P010,Normal delivery,Obstetrics,6500,True
+P011,Caesarean delivery,Obstetrics,10500,True
+P012,Hysterectomy,Gynaecology,14000,True
+P013,Cataract surgery,Ophthalmology,7800,True
+P014,LASIK,Ophthalmology,6200,True
+P015,Colonoscopy,Gastroenterology,3300,True
+P016,Gastroscopy,Gastroenterology,2400,True
+P017,Appendectomy,General Surgery,9500,True
+P018,Gallbladder removal,General Surgery,12500,True
+P019,Tonsillectomy,ENT,6200,True
+P020,Chemotherapy cycle,Oncology,4800,True

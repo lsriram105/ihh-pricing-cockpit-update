@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# Local development
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# Local temporary files
+tmp/
+temp/

@@ -1,0 +1,18 @@
+﻿HospitalID,HospitalName,Region,Active
+H01,IHH Hospital 01,Central,True
+H02,IHH Hospital 02,Central,True
+H03,IHH Hospital 03,Central,True
+H04,IHH Hospital 04,Central,True
+H05,IHH Hospital 05,Central,True
+H06,IHH Hospital 06,North,True
+H07,IHH Hospital 07,North,True
+H08,IHH Hospital 08,North,True
+H09,IHH Hospital 09,North,True
+H10,IHH Hospital 10,South,True
+H11,IHH Hospital 11,South,True
+H12,IHH Hospital 12,South,True
+H13,IHH Hospital 13,South,True
+H14,IHH Hospital 14,East,True
+H15,IHH Hospital 15,East,True
+H16,IHH Hospital 16,East,True
+H17,IHH Hospital 17,East,True

@@ -1,0 +1,41 @@
+{
+  "PricingRecords": {
+    "Title": "Text",
+    "RecordID": "Text",
+    "HospitalID": "Text",
+    "ProcedureID": "Text",
+    "Month": "DateTime",
+    "ListPriceRM": "Number",
+    "RealizedBillRM": "Number",
+    "NetworkBenchmarkRM": "Number",
+    "GapPct": "Number",
+    "MonthlyVolume": "Number",
+    "DataQualityStatus": "Choice",
+    "LastUpdatedUTC": "DateTime"
+  },
+  "PricingScenarios": {
+    "Title": "Text",
+    "ScenarioID": "Text",
+    "HospitalID": "Text",
+    "ProcedureID": "Text",
+    "ProposedAdjustmentPct": "Number",
+    "Rationale": "MultilineText",
+    "Status": "Choice",
+    "Version": "Text",
+    "SubmittedByRole": "Text",
+    "CurrentOwnerRole": "Text",
+    "LastUpdatedUTC": "DateTime"
+  },
+  "PricingAuditLog": {
+    "Title": "Text",
+    "AuditID": "Text",
+    "ScenarioID": "Text",
+    "Action": "Choice",
+    "ChangedField": "Text",
+    "OldValue": "Text",
+    "NewValue": "Text",
+    "ChangedByRole": "Text",
+    "TimestampUTC": "DateTime",
+    "Comment": "MultilineText"
+  }
+}
